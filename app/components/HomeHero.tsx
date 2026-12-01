@@ -143,7 +143,7 @@ export default function HomeHero() {
             sizes="100vw"
             className="object-cover object-center opacity-95"
           />
-{/* 
+
           <video
             ref={videoRef}
             autoPlay
@@ -151,10 +151,10 @@ export default function HomeHero() {
             loop
             playsInline
             poster="/assets/images/Porto-River-Digital-Panorama.webp"
-            className="absolute inset-0 h-full w-full object-cover opacity-70 mix-blend-screen"
+            className="absolute inset-0 h-full w-full object-cover object-center opacity-95"
           >
-            <source src="/assets/videos/MES-vid.mp4" type="video/mp4" />
-          </video> */}
+            <source src="/assets/videos/athena-porto-hero-1600x620-master.mp4" type="video/mp4" />
+          </video>
 
           <div
             aria-hidden
@@ -215,13 +215,10 @@ export default function HomeHero() {
           <ChevronRight size={18} />
         </button>
 
-        {/* Hero Content & Metrics Container */}
-        <div className="relative z-10 flex min-h-[600px] sm:min-h-[640px] lg:h-full flex-col justify-between">
-          {/* Main Hero Header & CTAs */}
-          <div className="eu-container w-full pt-24 sm:pt-28 lg:pt-32 pb-2 sm:pb-3 px-12 sm:px-14 lg:px-6">
+         <div className="relative z-10 flex min-h-[600px] sm:min-h-[640px] lg:h-full flex-col justify-between">
+           <div className="eu-container w-full pt-24 sm:pt-28 lg:pt-32 pb-2 sm:pb-3 px-12 sm:px-14 lg:px-6">
             <div className="relative min-h-[215px] sm:min-h-[300px] flex items-center">
-              {/* Slide 0 Content */}
-              <div
+               <div
                 aria-hidden={activeSlide !== 0}
                 className={`max-w-2xl space-y-4 sm:space-y-5 transition-all duration-500 ${
                   activeSlide === 0
