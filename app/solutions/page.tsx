@@ -101,7 +101,7 @@ export default function SolutionsPage() {
                 </div>
 
                 <div
-                  className={`relative h-[380px] sm:h-[440px] overflow-hidden rounded-2xl border border-slate-200/80 shadow-md lg:col-span-6 ${
+                  className={`relative aspect-[16/10] w-full overflow-hidden rounded-2xl border border-slate-200/80 bg-[#081225] shadow-md lg:col-span-6 ${
                     isEven ? "lg:order-1" : "lg:order-2"
                   }`}
                 >
@@ -109,8 +109,23 @@ export default function SolutionsPage() {
                     src={sol.image}
                     alt={sol.title}
                     fill
+                    sizes="(max-width: 1024px) 100vw, 50vw"
                     className="object-cover"
                   />
+                  {sol.id === "siemens-opcenter" && (
+                    <div className="absolute right-4 top-4 flex items-center gap-2.5 rounded-xl border border-white/25 bg-white/95 px-3.5 py-2 shadow-lg backdrop-blur-sm">
+                      <Image
+                        src="/assets/images/03.webp"
+                        alt="Siemens"
+                        width={76}
+                        height={16}
+                        className="h-3.5 w-auto object-contain"
+                      />
+                      <span className="border-l border-slate-300 pl-2.5 text-[11px] font-bold uppercase tracking-wider text-[#15356e]">
+                        Alliance Partner
+                      </span>
+                    </div>
+                  )}
                 </div>
               </div>
             );

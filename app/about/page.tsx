@@ -52,7 +52,7 @@ export default function AboutPage() {
         eyebrow="About Athena · European Union"
         title="Global Manufacturing Expertise, Anchored in Portugal"
         description="Founded in 2011 and now operating across Europe through Athena Technology, Unipessoal, Lda. in Maia, Porto—combining boutique engineering agility with enterprise-scale MES and AI execution."
-        image="/assets/images/aboutus.webp"
+        image="/assets/images/about-hero.jpg"
         ctaLabel="Connect with Portugal Hub"
         ctaHref="/contact"
       />

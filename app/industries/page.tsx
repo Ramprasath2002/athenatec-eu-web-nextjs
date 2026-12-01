@@ -18,7 +18,7 @@ export default function IndustriesPage() {
         eyebrow="Industry Expertise · Europe"
         title="Mission-Critical Manufacturing Sectors"
         description="Deep domain engineering for high-tech, medical device, electronics, and precision discrete manufacturing plants across Europe."
-        image="/assets/images/discrete-manufacturing.webp"
+        image="/assets/images/industries-hero.jpg"
         ctaLabel="Consult Industry Specialists"
         ctaHref="/contact"
       />

@@ -25,7 +25,7 @@ export default function InsightsClient() {
         eyebrow="Insights & Newsroom · Europe"
         title="Manufacturing Intelligence, Architecture & News"
         description="Stay ahead with technical perspectives on Critical Manufacturing MES, EU NIS2 readiness, ERP integration blueprints, and European industry announcements from our hub in Maia, Porto."
-        image="/assets/images/webiner-banner.webp"
+        image="/assets/images/newsroom-banner.webp"
         ctaLabel="Explore European News"
         ctaHref="#insights-grid"
       />

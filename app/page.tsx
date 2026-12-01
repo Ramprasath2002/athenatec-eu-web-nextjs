@@ -3,7 +3,12 @@ import Link from "next/link";
 import {
   ArrowRight,
   CheckCircle2,
+  Compass,
   Globe2,
+  PenTool,
+  ShieldCheck,
+  TrendingUp,
+  Wrench,
 } from "lucide-react";
 import HomeHero from "./components/HomeHero";
 import WhatWeDoSection from "./components/WhatWeDoSection";
@@ -154,25 +159,35 @@ export default function HomePage() {
           </div>
 
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
-            {DELIVERY_PHASES.map((phase) => (
-              <div
-                key={phase.step}
-                className="rounded-2xl border border-[#dbe9f3] bg-[#f8fafc] p-6 transition hover:border-[#17ace4] hover:bg-white hover:shadow-md"
-              >
-                <span className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-[#1c4584] text-xs font-bold text-white">
-                  {phase.step}
-                </span>
-                <h3 className="mt-4 text-lg font-bold text-[#15356e]">{phase.title}</h3>
-                <ul className="mt-3 space-y-2 text-xs leading-relaxed text-slate-600">
-                  {phase.items.map((pt) => (
-                    <li key={pt} className="flex items-start gap-2">
-                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#17ace4]" />
-                      <span>{pt}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
+            {DELIVERY_PHASES.map((phase) => {
+              const phaseIcons: Record<string, typeof Compass> = {
+                Discover: Compass,
+                Design: PenTool,
+                Build: Wrench,
+                Validate: ShieldCheck,
+                Scale: TrendingUp,
+              };
+              const PhaseIcon = phaseIcons[phase.title] ?? Compass;
+              return (
+                <div
+                  key={phase.step}
+                  className="group rounded-2xl border border-[#dbe9f3] bg-[#f8fafc] p-6 transition hover:border-[#17ace4] hover:bg-white hover:shadow-md"
+                >
+                  <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#1c4584] text-white transition group-hover:bg-[#17ace4]">
+                    <PhaseIcon size={18} />
+                  </span>
+                  <h3 className="mt-4 text-lg font-bold text-[#15356e]">{phase.title}</h3>
+                  <ul className="mt-3 space-y-2 text-xs leading-relaxed text-slate-600">
+                    {phase.items.map((pt) => (
+                      <li key={pt} className="flex items-start gap-2">
+                        <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#17ace4]" />
+                        <span>{pt}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              );
+            })}
           </div>
         </div>
       </section>

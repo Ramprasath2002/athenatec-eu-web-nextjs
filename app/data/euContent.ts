@@ -67,7 +67,7 @@ export const SOLUTIONS_DATA = [
             "Cloud application security, Secure SDLC, and DevSecOps automation",
             "Strategic vCISO leadership and security awareness programs"
         ],
-        image: "/assets/images/IT-Cyber-Security.webp"
+        image: "/assets/images/CSS.webp"
     },
     {
         id: "managed-services",
@@ -81,7 +81,7 @@ export const SOLUTIONS_DATA = [
             "Proactive remote monitoring for applications, databases, and server infrastructure",
             "Flexible nearshore engineering teams from our Maia, Porto European hub"
         ],
-        image: "/assets/images/application-support.webp"
+        image: "/assets/images/businessman-using-laptop-while-showing-icon-cloud-files-technology-innovation-virtual-screen-concept-data-management-system-scaled-1.webp"
     },
     {
         id: "equipment-iot",
@@ -218,7 +218,7 @@ export const INDUSTRIES_DATA = [
             "Shop-floor mobility on rugged handhelds to eliminate fixed terminal delays",
             "Enterprise-wide OEE, throughput, and schedule adherence visibility"
         ],
-        image: "/assets/images/collection-white-gears-clean-surface-symbolizing-teamwork-engineering-creativity-design-scaled.webp",
+        image: "/assets/images/shutterstock_1096141913.webp",
         complianceNote: "Engineered for Industry 4.0 & Industry 5.0 European factories"
     }
 ];

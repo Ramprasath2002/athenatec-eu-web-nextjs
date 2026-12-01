@@ -153,14 +153,22 @@ export default function ServicesArcShowcase({
 
               {/* Featured Visual Card */}
               <div className="mx-auto mt-6 w-full max-w-[700px] rounded-2xl border border-[#dbe9f3] bg-white p-1 shadow-sm">
-                <div className="relative h-[260px] sm:h-[340px] lg:h-[370px] w-full overflow-hidden rounded-xl bg-[#081225]">
+                <div
+                  className={`relative h-[260px] sm:h-[340px] lg:h-[370px] w-full overflow-hidden rounded-xl ${
+                    activeService.id === "siemens-opcenter" ? "bg-[#020c27]" : "bg-[#081225]"
+                  }`}
+                >
                   <Image
                     key={activeService.id}
                     src={activeService.image}
                     alt={activeService.title}
                     fill
                     sizes="(max-width: 1024px) 100vw, 700px"
-                    className="object-cover transition-opacity duration-500"
+                    className={`transition-opacity duration-500 ${
+                      activeService.id === "siemens-opcenter"
+                        ? "object-contain p-3"
+                        : "object-cover"
+                    }`}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#081225]/65 via-transparent to-transparent" />
                   <span className="absolute bottom-3 left-3 rounded-full bg-white/95 px-3 py-1 text-[11px] font-semibold text-[#15356e] shadow-sm">

@@ -18,7 +18,7 @@ export default function ContactPage() {
         eyebrow="European Hub · Contact Desk"
         title="Connect with Our European Manufacturing Desk"
         description="Headquartered in Maia, Porto, Portugal—our team supports enterprise manufacturers across the EU with architecture, implementation, upgrades, and 24/7 hypercare."
-        image="/assets/images/contact-us.webp"
+        image="/assets/images/contact-hero.jpg"
         ctaLabel="Send an Inquiry"
         ctaHref="#inquiry-form"
       />

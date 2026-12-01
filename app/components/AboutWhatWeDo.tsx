@@ -11,7 +11,6 @@ import {
 
 const TAILORED_SECTORS = [
   {
-    code: "01",
     title: "Semiconductor",
     description:
       "Athena offers comprehensive MES, CMMS, and analytics services for the semiconductor industry, partnering with clients to deliver top solutions.",
@@ -21,7 +20,6 @@ const TAILORED_SECTORS = [
     icon: Cpu,
   },
   {
-    code: "02",
     title: "Electronics",
     description:
       "Athena's MES Solutions for the Electronics Industry streamline high-volume production, ensuring product quality and high yield through efficient PCB, PCBA, Mechanical Assembly, box-build, and testing processes.",
@@ -31,7 +29,6 @@ const TAILORED_SECTORS = [
     icon: CircuitBoard,
   },
   {
-    code: "03",
     title: "MED Devices",
     description:
       "Athena's proven expertise in medical device manufacturing and rapid implementations helps customers innovate, cut costs, and achieve high-quality products.",
@@ -42,7 +39,6 @@ const TAILORED_SECTORS = [
     icon: HeartPulse,
   },
   {
-    code: "04",
     title: "LED / Battery Manufacturing",
     description:
       "Athena excels in addressing complex manufacturing challenges with rapid implementation, delivering a robust, integrated, and scalable data-centric enterprise.",
@@ -53,7 +49,6 @@ const TAILORED_SECTORS = [
     icon: BatteryCharging,
   },
   {
-    code: "05",
     title: "Solar",
     description:
       "Solar manufacturing's complexities, such as Applied Materials and SPC, demand advanced analytics and continuous experimentation. Athena's expertise and passion position us to effectively tackle these challenges.",
@@ -93,37 +88,37 @@ export default function AboutWhatWeDo() {
           </Link>
         </div>
 
-        {/* Balanced 2 + 3 Bento Grid */}
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-6">
-          {TAILORED_SECTORS.map((sector, idx) => {
+        {/* Uniform 3-Column Sector Cards Grid */}
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {TAILORED_SECTORS.map((sector) => {
             const Icon = sector.icon;
-            const spanClass = idx < 2 ? "lg:col-span-3" : "lg:col-span-2";
             return (
               <Link
                 key={sector.title}
                 href={sector.href}
-                className={`group flex flex-col overflow-hidden rounded-3xl border border-[#dbe9f3] bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#17ace4] hover:shadow-xl ${spanClass}`}
+                className="group flex flex-col overflow-hidden rounded-3xl border border-[#dbe9f3] bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#17ace4] hover:shadow-xl"
               >
                 <div className="relative h-52 w-full overflow-hidden bg-[#081225]">
                   <Image
                     src={sector.image}
                     alt={sector.title}
                     fill
-                    sizes={idx < 2 ? "(max-width: 1024px) 100vw, 50vw" : "(max-width: 1024px) 100vw, 33vw"}
+                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     className="object-cover transition duration-500 group-hover:scale-105"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#081225]/60 via-transparent to-transparent" />
-                  <div className="absolute left-4 top-4 inline-flex items-center gap-2 rounded-full border border-white/25 bg-[#081225]/65 px-3 py-1.5 text-xs font-semibold text-white backdrop-blur-md">
-                    <Icon size={14} className="text-[#17ace4]" />
-                    <span>{sector.code}</span>
-                  </div>
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#081225]/50 via-transparent to-transparent" />
                 </div>
 
                 <div className="flex flex-1 flex-col justify-between p-6 sm:p-7">
                   <div>
-                    <h3 className="text-xl font-bold text-[#15356e] transition group-hover:text-[#1c4584]">
-                      {sector.title}
-                    </h3>
+                    <div className="flex items-center gap-3">
+                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#eef8fd] text-[#00a3e0] transition group-hover:bg-[#00a3e0] group-hover:text-white">
+                        <Icon size={18} />
+                      </span>
+                      <h3 className="text-xl font-bold text-[#15356e] transition group-hover:text-[#1c4584]">
+                        {sector.title}
+                      </h3>
+                    </div>
                     <span className="mt-2.5 block h-0.5 w-10 bg-[#dbe9f3] transition-colors group-hover:bg-[#17ace4]" />
                     <p className="mt-3 text-sm leading-relaxed text-slate-600">
                       {sector.description}
