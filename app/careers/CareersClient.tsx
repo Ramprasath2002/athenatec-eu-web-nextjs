@@ -21,7 +21,7 @@ export default function CareersClient() {
       <SubpageHero
         eyebrow="Careers · European Delivery Hub"
         title="Build the Future of Smart Manufacturing in Europe"
-        description="Join Athena Technology, Unipessoal, Lda. in Maia, Porto. We offer exceptional engineering challenges across Critical Manufacturing MES, enterprise ERP integrations, and Agentic AI."
+        description="Join Athena Technology, Unipessoal, Lda. in Maia, Porto. We offer exceptional engineering challenges across Siemens Opcenter MES & APS, enterprise ERP integrations, and Agentic AI."
         image="/assets/images/Careers-eu.webp"
         ctaLabel="View Open Opportunities"
         ctaHref="#positions"

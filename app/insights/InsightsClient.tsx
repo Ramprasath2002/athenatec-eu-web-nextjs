@@ -24,7 +24,7 @@ export default function InsightsClient() {
       <SubpageHero
         eyebrow="Insights & Newsroom · Europe"
         title="Manufacturing Intelligence, Architecture & News"
-        description="Stay ahead with technical perspectives on Critical Manufacturing MES, EU NIS2 readiness, ERP integration blueprints, and European industry announcements from our hub in Maia, Porto."
+        description="Stay ahead with technical perspectives on Siemens Opcenter MES, EU NIS2 readiness, ERP integration blueprints, and European industry announcements from our hub in Maia, Porto."
         image="/assets/images/newsroom-banner.webp"
         ctaLabel="Explore European News"
         ctaHref="#insights-grid"

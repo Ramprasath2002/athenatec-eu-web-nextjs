@@ -35,8 +35,8 @@ const milestones = [
   },
   {
     year: "2020+",
-    title: "Global Delivery & Critical Manufacturing CoE",
-    desc: "Scaled beyond 200+ specialists with dedicated Centers of Excellence for Critical Manufacturing MES, ERP, and cybersecurity.",
+    title: "Global Delivery & Siemens Opcenter CoE",
+    desc: "Scaled beyond 200+ specialists with dedicated Centers of Excellence for Siemens Opcenter MES & APS, ERP, and cybersecurity.",
   },
   {
     year: "2026",

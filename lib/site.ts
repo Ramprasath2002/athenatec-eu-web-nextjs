@@ -3,6 +3,7 @@ export type Locale = "en" | "pt";
 export const SITE_INFO = {
   brandName: "Athena Technology Solutions",
   shortName: "Athenatec EU",
+  siteUrl: "https://eu.athenatec.com",
   legalEntity: "Athena Technology, Unipessoal, Lda.",
   nipc: "519497619",
   addressLine1: "Rua Engenheiro Frederico Ulrich, 2650, lote 8",
@@ -35,7 +36,7 @@ export const UI_COPY = {
       titleLine1: "Engineering Europe's",
       titleLine2: "Smart Manufacturing",
       subtitle:
-        "Enterprise MES, Critical Manufacturing, and Agentic AI solutions — delivered with European precision from our hub in Maia, Porto.",
+        "Siemens Opcenter MES, Enterprise MES, Industrial Cybersecurity, and Agentic AI solutions — delivered with European precision from our hub in Maia, Porto.",
       primaryCta: "Explore solutions",
       secondaryCta: "Contact Portugal",
       pauseVideo: "Pause background media",
@@ -76,7 +77,7 @@ export const UI_COPY = {
       titleLine1: "Engenharia para a Indústria",
       titleLine2: "Inteligente na Europa",
       subtitle:
-        "Soluções empresariais de MES, Critical Manufacturing e IA Agêntica — entregues com rigor europeu a partir do nosso hub na Maia, Porto.",
+        "Soluções empresariais de Siemens Opcenter MES, MES Empresarial, Cibersegurança Industrial e IA Agêntica — entregues com rigor europeu a partir do nosso hub na Maia, Porto.",
       primaryCta: "Explorar soluções",
       secondaryCta: "Contactar Portugal",
       pauseVideo: "Pausar vídeo de fundo",

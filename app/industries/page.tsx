@@ -16,7 +16,7 @@ export default function IndustriesPage() {
     <>
       <SubpageHero
         eyebrow="Industry Expertise · Europe"
-        title="Mission-Critical Manufacturing Sectors"
+        title="High-Precision Manufacturing Sectors"
         description="Deep domain engineering for high-tech, medical device, electronics, and precision discrete manufacturing plants across Europe."
         image="/assets/images/industries-hero.jpg"
         ctaLabel="Consult Industry Specialists"

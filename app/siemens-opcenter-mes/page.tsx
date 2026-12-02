@@ -176,10 +176,10 @@ export default function SiemensOpcenterMesPage() {
                 <ArrowRight size={15} />
               </Link>
               <Link
-                href="/critical-manufacturing-mes"
+                href="/solutions"
                 className="inline-flex items-center gap-2 rounded-lg border border-slate-200 px-5 py-3 text-sm font-semibold text-[#15356e] transition hover:border-[#1c4584]"
               >
-                <span>Explore Critical Manufacturing MES</span>
+                <span>Explore All Solutions</span>
               </Link>
             </div>
           </div>

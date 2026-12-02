@@ -7,9 +7,9 @@ import { ArrowRight } from "lucide-react";
 import { SOLUTIONS_DATA } from "../data/euContent";
 
 const CIRCLE_LABELS: Record<string, string> = {
-  "critical-manufacturing": "Critical Mfg MES",
   "siemens-opcenter": "Siemens Opcenter",
   "mes-implementation": "Enterprise MES",
+  "erp-integration": "Enterprise ERP",
   "accelerators-ai": "FabOrchestrator AI",
   "cyber-security": "Cyber Security",
   "managed-services": "Managed Services",
@@ -17,7 +17,6 @@ const CIRCLE_LABELS: Record<string, string> = {
 };
 
 const SERVICE_LINKS: Record<string, string> = {
-  "critical-manufacturing": "/critical-manufacturing-mes",
   "siemens-opcenter": "/siemens-opcenter-mes",
 };
 

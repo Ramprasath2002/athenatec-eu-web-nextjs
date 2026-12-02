@@ -1,17 +1,17 @@
 export const SOLUTIONS_DATA = [
     {
-        id: "critical-manufacturing",
-        eyebrow: "Premier European Partnership",
-        title: "Critical Manufacturing MES",
-        badge: "Center of Excellence · Porto & Global",
-        summary: "As a Critical Manufacturing Premier Partner with a dedicated Center of Excellence, Athena designs, implements, upgrades, and integrates CM MES for complex European semiconductor, medical device, and electronics facilities.",
+        id: "erp-integration",
+        eyebrow: "Enterprise Systems Synchronization",
+        title: "Enterprise ERP & SAP Integration",
+        badge: "SAP & Oracle Cloud · Europe",
+        summary: "Athena connects European shop-floor MES execution with SAP S/4HANA and Oracle Cloud ERP in real time—unifying work orders, inventory logistics, quality releases, and maintenance workflows across multi-site plants.",
         highlights: [
-            "Greenfield CM MES architecture, modeling, and multi-site global templates",
-            "SECS/GEM, OPC-UA, Modbus, and automated factory equipment IoT integration",
-            "Real-time SAP & Oracle ERP synchronization across European plants",
-            "Custom UI, reporting, automated regression testing, and 24/7 hypercare"
+            "Real-time bidirectional SAP & Oracle Cloud ERP shop-floor synchronization",
+            "Automated BOM, routing, work order release, and lot consumption messaging",
+            "Multi-site inventory logistics, serialized genealogy, and maintenance alignment",
+            "Resilient queue-based middleware and zero-downtime cutover architecture"
         ],
-        image: "/assets/images/CMC.webp"
+        image: "/assets/images/ERP.webp"
     },
     {
         id: "siemens-opcenter",
@@ -231,7 +231,7 @@ export const INSIGHTS_DATA = [
         readTime: "4 min read",
         featured: true,
         title: "Athena Technology Solutions Expands into Europe and Opens Its First European Office in Portugal",
-        excerpt: "Athena Technology, Unipessoal, Lda. establishes its European Hub in Maia, Porto to deliver nearshore MES, Critical Manufacturing, and Agentic AI services across the European Union.",
+        excerpt: "Athena Technology, Unipessoal, Lda. establishes its European Hub in Maia, Porto to deliver nearshore Siemens Opcenter MES, enterprise ERP, and Agentic AI services across the European Union.",
         image: "/assets/images/Porto-River-Digital-Panorama.webp",
         highlights: [
             "First European legal entity: Athena Technology, Unipessoal, Lda. (NIPC 519497619)",
@@ -249,11 +249,11 @@ export const INSIGHTS_DATA = [
             {
                 heading: "Why Portugal & the Porto Region",
                 paragraphs: [
-                    "Northern Portugal has emerged as one of Europe's premier centers for manufacturing software engineering, industrial automation, and Critical Manufacturing MES talent. Establishing operations in Maia enables close collaboration with technology partners, universities, and multi-site European manufacturing leaders."
+                    "Northern Portugal has emerged as one of Europe's premier centers for manufacturing software engineering, industrial automation, and enterprise MES talent. Establishing operations in Maia enables close collaboration with technology partners, universities, and multi-site European manufacturing leaders."
                 ],
                 bullets: [
                     "Real-time WET/CET collaboration across DACH, Benelux, Nordics, France, Iberia, and UK",
-                    "Dedicated Critical Manufacturing MES, enterprise integration, and FabOrchestrator.AI specialists",
+                    "Dedicated Siemens Opcenter MES, enterprise integration, and FabOrchestrator.AI specialists",
                     "Hybrid global delivery backed by US headquarters and international engineering centers"
                 ]
             },
@@ -266,12 +266,12 @@ export const INSIGHTS_DATA = [
         ]
     },
     {
-        slug: "equipment-integration-cm-mes",
+        slug: "equipment-integration-opcenter-mes",
         category: "Case Study",
-        badge: "Critical Manufacturing MES",
+        badge: "Siemens Opcenter MES",
         date: "Case Study",
         readTime: "5 min read",
-        title: "Global Equipment Integration with Critical Manufacturing MES in Semiconductors",
+        title: "Global Equipment Integration with Siemens Opcenter MES in Semiconductors",
         excerpt: "Implementing multi-protocol IoT and SECS/GEM equipment connectivity across global semiconductor manufacturing facilities for real-time process automation.",
         image: "/assets/images/2506-1707.webp",
         highlights: [
@@ -283,13 +283,13 @@ export const INSIGHTS_DATA = [
             {
                 heading: "Business Context",
                 paragraphs: [
-                    "A global semiconductor leader needed a standardized backend equipment integration layer across multiple manufacturing facilities running Critical Manufacturing MES, replacing fragmented point-to-point scripts."
+                    "A global semiconductor leader needed a standardized backend equipment integration layer across multiple manufacturing facilities running Siemens Opcenter Execution (Camstar), replacing fragmented point-to-point scripts."
                 ]
             },
             {
                 heading: "Solution Delivered",
                 paragraphs: [
-                    "Athena architected and implemented a scalable IoT and equipment integration framework connecting shop-floor tools directly to CM MES via SECS/GEM, OPC-UA, Modbus, Serial (RS-232), and structured file drivers."
+                    "Athena architected and implemented a scalable IoT and equipment integration framework connecting shop-floor tools directly to Opcenter MES via SECS/GEM, OPC-UA, Modbus, Serial (RS-232), and structured file drivers."
                 ],
                 bullets: [
                     "Eliminated manual data entry at process and metrology stations",
@@ -300,16 +300,16 @@ export const INSIGHTS_DATA = [
         ]
     },
     {
-        slug: "sap-cm-mes-integration",
+        slug: "sap-mes-integration",
         category: "Case Study",
         badge: "Enterprise Integration",
         date: "Case Study",
         readTime: "5 min read",
-        title: "Real-Time Synchronization Between SAP and Critical Manufacturing MES Across Five Factories",
+        title: "Real-Time Synchronization Between SAP and Enterprise MES Across Five Factories",
         excerpt: "Enterprise integration unifying material management, maintenance models, and logistics across five global manufacturing sites.",
         image: "/assets/images/sap-system-software-automation-concept-virtual-screen-data-center-scaled.webp",
         highlights: [
-            "Five global factories synchronized in real time between SAP and CM MES",
+            "Five global factories synchronized in real time between SAP and Enterprise MES",
             "Custom material logistics, maintenance model, and parts movement workflows",
             "OPC-UA and file driver orchestration with zero production interruption"
         ],
@@ -317,7 +317,7 @@ export const INSIGHTS_DATA = [
             {
                 heading: "Enterprise Integration Scope",
                 paragraphs: [
-                    "Athena engineered real-time bidirectional synchronization between SAP ERP and Critical Manufacturing MES across five manufacturing sites, ensuring accurate work order execution, inventory movements, and maintenance coordination."
+                    "Athena engineered real-time bidirectional synchronization between SAP ERP and shop-floor MES execution across five manufacturing sites, ensuring accurate work order execution, inventory movements, and maintenance coordination."
                 ]
             },
             {
@@ -358,16 +358,16 @@ export const INSIGHTS_DATA = [
         ]
     },
     {
-        slug: "cm-mes-solar-panel-implementation",
+        slug: "opcenter-mes-solar-panel-implementation",
         category: "Case Study",
         badge: "Clean Energy MES",
         date: "Case Study",
         readTime: "4 min read",
-        title: "Critical Manufacturing MES Implementation & Customization for High-Volume Solar Manufacturing",
-        excerpt: "Transitioning a state-of-the-art solar panel plant from a home-grown legacy tool to a scalable, upgraded Critical Manufacturing MES platform.",
-        image: "/assets/images/CaseStudy-03.webp",
+        title: "Siemens Opcenter MES Implementation & Customization for High-Volume Solar Manufacturing",
+        excerpt: "Transitioning a state-of-the-art solar panel plant from a home-grown legacy tool to a scalable, upgraded Siemens Opcenter MES platform.",
+        image: "/assets/images/Seimens-Roadmap.webp",
         highlights: [
-            "Full migration from legacy home-grown system to latest CM MES release",
+            "Full migration from legacy home-grown system to latest Siemens Opcenter MES release",
             "Custom operational reporting, traceability, and industry best-practice workflows",
             "Sustained post-deployment hypercare and continuous enhancement"
         ],
@@ -375,7 +375,7 @@ export const INSIGHTS_DATA = [
             {
                 heading: "Modernization Journey",
                 paragraphs: [
-                    "To scale output and enforce end-to-end panel traceability, Athena replaced a custom legacy tracking tool with Critical Manufacturing MES—delivering tailored workflows, real-time yield dashboards, and long-term managed support."
+                    "To scale output and enforce end-to-end panel traceability, Athena replaced a custom legacy tracking tool with Siemens Opcenter MES—delivering tailored workflows, real-time yield dashboards, and long-term managed support."
                 ]
             }
         ]
@@ -383,22 +383,22 @@ export const INSIGHTS_DATA = [
 ];
 export const EU_JOBS = [
     {
-        slug: "critical-manufacturing-mes-architect-porto",
-        title: "Critical Manufacturing MES Solution Architect",
+        slug: "siemens-opcenter-mes-architect-porto",
+        title: "Siemens Opcenter MES Solution Architect",
         department: "MES Center of Excellence",
         location: "Maia / Porto, Portugal",
         workModel: "Hybrid · Portugal & EU",
         experience: "6+ Years",
-        overview: "Lead architecture, blueprinting, and multi-site rollouts for Critical Manufacturing MES programs across European semiconductor, medical device, and electronics clients.",
+        overview: "Lead architecture, blueprinting, and multi-site rollouts for Siemens Opcenter Execution (Camstar) and APS programs across European semiconductor, medical device, and electronics clients.",
         responsibilities: [
-            "Design scalable CM MES factory models, routing, WIP, and integration architectures",
+            "Design scalable Opcenter MES factory models, routing, WIP, and integration architectures",
             "Lead client discovery workshops across Portugal and European manufacturing sites",
             "Collaborate with IoT/equipment integration engineers on SECS/GEM and OPC-UA flows",
             "Mentor nearshore MES engineers in our Maia, Porto delivery hub"
         ],
         requirements: [
-            "Deep hands-on experience designing or implementing Critical Manufacturing MES",
-            "Strong background in C# / .NET, TypeScript / Angular, SQL, and REST/gRPC APIs",
+            "Deep hands-on experience designing or implementing Siemens Opcenter Execution / Camstar MES",
+            "Strong background in C# / .NET, TypeScript, SQL, and REST/gRPC APIs",
             "Fluency in English (Portuguese, German, or Spanish is a plus)",
             "EU work authorization"
         ]
@@ -463,8 +463,8 @@ export const EU_JOBS = [
 ];
 export const CLIENT_LOGOS = [
     {
-        src: "/assets/Clients/Critical-Manufacturing.webp",
-        name: "Critical Manufacturing"
+        src: "/assets/Clients/Siemens.webp",
+        name: "Siemens"
     },
     {
         src: "/assets/Clients/AMU1-OSRAM.webp",
@@ -558,7 +558,7 @@ export const EXECUTIVE_LEAD = {
     role: "Founder & CEO",
     image: "/assets/images/Senthil.webp",
     bio: "Senthil Ranganathan is the CEO and Founder of Athena Technology Solutions and a seasoned manufacturing technology leader with extensive experience driving digital transformation initiatives across global manufacturing organizations. Prior to founding Athena, Senthil worked with leading manufacturing companies including Seagate Technology and Solyndra, where he gained deep exposure to large-scale manufacturing operations, engineering processes, and enterprise manufacturing systems.",
-    fullBio: "Senthil Ranganathan founded Athena Technology Solutions in 2011 after holding key engineering and operational roles at Seagate Technology and Solyndra. With over 25 years of experience in semiconductor, solar, medical device, and electronics manufacturing systems, he leads Athena's global strategy, European Union expansion in Maia, Porto, Critical Manufacturing and Siemens Alliance partnerships, and the FabOrchestrator.AI Agentic AI vision.",
+    fullBio: "Senthil Ranganathan founded Athena Technology Solutions in 2011 after holding key engineering and operational roles at Seagate Technology and Solyndra. With over 25 years of experience in semiconductor, solar, medical device, and electronics manufacturing systems, he leads Athena's global strategy, European Union expansion in Maia, Porto, the Siemens Alliance partnership, and the FabOrchestrator.AI Agentic AI vision.",
     linkedin: "https://www.linkedin.com/in/senthil-ranganathan-6168406/"
 };
 
@@ -629,7 +629,7 @@ export const EU_FAQS = [
     },
     {
         question: "Which MES platforms do you support across European manufacturing sites?",
-        answer: "We run separate, specialized Centers of Excellence for both Critical Manufacturing MES (as a Premier Implementation Partner) and Siemens Opcenter MES & APS (as an official Siemens Alliance Partner), supporting greenfield rollouts, Camstar upgrades, equipment integration, and 24/7 hypercare."
+        answer: "We run a specialized Center of Excellence for Siemens Opcenter MES & APS (as an official Siemens Alliance Partner), alongside enterprise MES implementation, Camstar upgrades, equipment integration, ERP synchronization, and 24/7 hypercare."
     },
     {
         question: "How does your European hub align with EU regulations like GDPR, NIS2, and EU MDR?",
@@ -645,6 +645,6 @@ export const EU_FAQS = [
     },
     {
         question: "How do we engage Athena Europe for an assessment, pilot, or managed services?",
-        answer: "You can reach our Portugal desk directly via the Contact Portugal page to schedule a discovery workshop, conference room pilot (CRP), Opcenter or CM MES upgrade assessment, or nearshore staff augmentation briefing."
+        answer: "You can reach our Portugal desk directly via the Contact Portugal page to schedule a discovery workshop, conference room pilot (CRP), Opcenter MES upgrade assessment, or nearshore staff augmentation briefing."
     }
 ];

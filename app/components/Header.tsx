@@ -11,11 +11,6 @@ import { UI_COPY } from "@/lib/site";
 
 const SOLUTIONS_MENU = [
   {
-    title: "Critical Manufacturing MES",
-    desc: "Premier Partner CoE for implementation, upgrades & IoT",
-    href: "/critical-manufacturing-mes",
-  },
-  {
     title: "Siemens Opcenter MES",
     desc: "Alliance Partner for Opcenter Execution, Camstar & APS",
     href: "/siemens-opcenter-mes",
@@ -24,6 +19,11 @@ const SOLUTIONS_MENU = [
     title: "Enterprise MES Implementation",
     desc: "Discovery, validation, eDHR/eBR & shop-floor integration",
     href: "/solutions#mes-implementation",
+  },
+  {
+    title: "Enterprise ERP & SAP Integration",
+    desc: "Real-time SAP & Oracle ERP shop-floor synchronization",
+    href: "/solutions#erp-integration",
   },
   {
     title: "FabOrchestrator.AI & Accelerators",

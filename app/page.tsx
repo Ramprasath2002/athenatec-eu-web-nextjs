@@ -56,7 +56,7 @@ export default function HomePage() {
       {/* 3. What We Do */}
       <WhatWeDoSection />
 
-      {/* 4. Strategic Portugal & Critical Manufacturing Spotlight */}
+      {/* 4. Strategic Portugal & Siemens Opcenter MES Spotlight */}
       <section className="bg-white py-20">
         <div className="eu-container grid items-center gap-12 lg:grid-cols-12">
           <div className="lg:col-span-6 space-y-6">
@@ -68,14 +68,14 @@ export default function HomePage() {
               From our European legal headquarters in Moreira, Maia (Porto)—{" "}
               <strong className="text-[#15356e]">{SITE_INFO.legalEntity}</strong>—Athena
               partners with high-tech and regulated manufacturers across the EU to implement
-              Critical Manufacturing MES, Siemens Opcenter MES, enterprise ERP integrations,
+              Siemens Opcenter MES &amp; APS, enterprise ERP integrations,
               industrial cybersecurity, and Agentic AI orchestration.
             </p>
             <ul className="space-y-3 text-sm text-slate-700">
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 size={18} className="mt-0.5 shrink-0 text-[#17ace4]" />
                 <span>
-                  Dedicated Critical Manufacturing &amp; Siemens Opcenter Centers of Excellence
+                  Dedicated Siemens Opcenter MES &amp; APS Center of Excellence
                 </span>
               </li>
               <li className="flex items-start gap-2.5">
@@ -93,17 +93,17 @@ export default function HomePage() {
             </ul>
             <div className="flex flex-wrap gap-3 pt-2">
               <Link
-                href="/critical-manufacturing-mes"
+                href="/siemens-opcenter-mes"
                 className="inline-flex items-center gap-2 rounded-lg bg-[#1c4584] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#17ace4]"
               >
-                <span>Critical Manufacturing MES</span>
+                <span>Siemens Opcenter MES</span>
                 <ArrowRight size={15} />
               </Link>
               <Link
-                href="/siemens-opcenter-mes"
+                href="/solutions"
                 className="inline-flex items-center gap-2 rounded-lg border border-slate-200 px-5 py-3 text-sm font-semibold text-[#15356e] transition hover:border-[#1c4584]"
               >
-                <span>Siemens Opcenter MES</span>
+                <span>Explore Solutions</span>
               </Link>
             </div>
           </div>
@@ -123,14 +123,14 @@ export default function HomePage() {
                 <div className="flex flex-wrap items-center justify-between gap-4">
                   <div>
                     <p className="text-xs font-semibold uppercase tracking-wider text-[#17ace4]">
-                      Premier Partner Spotlight
+                      Siemens Alliance Partner Spotlight
                     </p>
                     <p className="mt-1 text-base font-semibold">
-                      Critical Manufacturing MES Center of Excellence
+                      Siemens Opcenter MES Center of Excellence
                     </p>
                   </div>
                   <Link
-                    href="/critical-manufacturing-mes"
+                    href="/siemens-opcenter-mes"
                     className="inline-flex items-center gap-1.5 rounded-lg bg-white/10 px-4 py-2 text-xs font-semibold text-white transition hover:bg-[#17ace4] hover:text-[#061428]"
                   >
                     <span>View Capability</span>
@@ -225,7 +225,7 @@ export default function HomePage() {
                 </h2>
                 <p className="text-sm leading-relaxed text-[#dbeafe] sm:text-base">
                   Connect directly with our Portugal architecture and engineering team in Maia,
-                  Porto for Critical Manufacturing MES, Siemens Opcenter MES, enterprise
+                  Porto for Siemens Opcenter MES &amp; APS, enterprise
                   integrations, or cybersecurity advisory.
                 </p>
               </div>

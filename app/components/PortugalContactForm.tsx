@@ -9,7 +9,7 @@ export default function PortugalContactForm() {
     email: "",
     company: "",
     phone: "",
-    interest: "Critical Manufacturing MES",
+    interest: "Siemens Opcenter MES & APS",
     message: "",
   });
 
@@ -148,7 +148,6 @@ export default function PortugalContactForm() {
           onChange={handleChange}
           className="w-full rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-800 focus:border-[#17ace4] focus:outline-none focus:ring-1 focus:ring-[#17ace4]"
         >
-          <option value="Critical Manufacturing MES">Critical Manufacturing MES</option>
           <option value="Siemens Opcenter MES & APS">Siemens Opcenter MES &amp; APS</option>
           <option value="Enterprise MES Implementation">Enterprise MES Implementation</option>
           <option value="Enterprise ERP Integration">Enterprise ERP Integration</option>

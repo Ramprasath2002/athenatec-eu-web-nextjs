@@ -8,7 +8,7 @@ import { SOLUTIONS_DATA } from "../data/euContent";
 export const metadata: Metadata = {
   title: "Solutions & Services",
   description:
-    "Explore Athena Europe's Solutions & Services: Critical Manufacturing MES, Enterprise MES Implementation, FabOrchestrator.AI, Cyber Security (NIS2/ISO 27001), and Nearshore Managed Services.",
+    "Explore Athena Europe's Solutions & Services: Siemens Opcenter MES & APS, Enterprise MES Implementation, Enterprise ERP & SAP Integration, FabOrchestrator.AI, Cyber Security (NIS2/ISO 27001), and Nearshore Managed Services.",
 };
 
 export default function SolutionsPage() {
@@ -17,7 +17,7 @@ export default function SolutionsPage() {
       <SubpageHero
         eyebrow="Solutions & Services · Europe"
         title="Enterprise MES, AI & Cybersecurity Services"
-        description="Purpose-built manufacturing technology solutions delivered from Portugal across Europe—combining Critical Manufacturing MES excellence, Agentic AI, and ISO-aligned managed services."
+        description="Purpose-built manufacturing technology solutions delivered from Portugal across Europe—combining Siemens Opcenter MES excellence, Agentic AI, and ISO-aligned managed services."
         image="/assets/images/Mes-solution.webp"
         ctaLabel="Request a Portugal Consultation"
         ctaHref="/contact"
@@ -79,15 +79,6 @@ export default function SolutionsPage() {
                       <span>Inquire About {sol.title}</span>
                       <ArrowRight size={16} />
                     </Link>
-                    {sol.id === "critical-manufacturing" && (
-                      <Link
-                        href="/critical-manufacturing-mes"
-                        className="inline-flex items-center gap-2 rounded-lg border border-[#dbe9f3] px-5 py-3 text-sm font-semibold text-[#15356e] transition hover:border-[#17ace4] hover:text-[#17ace4]"
-                      >
-                        <span>Dedicated CM MES Page</span>
-                        <ArrowRight size={15} />
-                      </Link>
-                    )}
                     {sol.id === "siemens-opcenter" && (
                       <Link
                         href="/siemens-opcenter-mes"

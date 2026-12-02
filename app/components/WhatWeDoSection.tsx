@@ -17,10 +17,10 @@ const WHAT_WE_DO_CARDS = [
     icon: Layers,
   },
   {
-    title: "Critical Manufacturing MES",
+    title: "Cyber Security & NIS2",
     description:
-      "Deliver greenfield CM MES, multi-site templates, SECS/GEM IoT, and ERP integration.",
-    href: "/critical-manufacturing-mes",
+      "Strengthen OT/IT resilience with ISO 27001, VAPT, vCISO, and EU NIS2 governance.",
+    href: "/solutions#cyber-security",
     icon: CloudCog,
   },
   {
@@ -51,7 +51,7 @@ export default function WhatWeDoSection() {
             </h2>
 
             <p className="text-sm sm:text-base leading-relaxed text-slate-600">
-              From Critical Manufacturing &amp; Siemens Opcenter MES to Agentic AI-powered
+              From Siemens Opcenter MES &amp; APS to Enterprise ERP and Agentic AI-powered
               insights, we deliver innovative solutions tailored to your European operations.
             </p>
 

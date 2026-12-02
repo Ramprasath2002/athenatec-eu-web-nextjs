@@ -127,14 +127,6 @@ export default function Footer() {
             <ul className="space-y-2.5 text-sm text-slate-300">
               <li>
                 <Link
-                  href="/critical-manufacturing-mes"
-                  className="hover:text-[#17ace4] transition"
-                >
-                  Critical Manufacturing MES
-                </Link>
-              </li>
-              <li>
-                <Link
                   href="/siemens-opcenter-mes"
                   className="hover:text-[#17ace4] transition"
                 >
@@ -147,6 +139,14 @@ export default function Footer() {
                   className="hover:text-[#17ace4] transition"
                 >
                   Enterprise MES
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/solutions#erp-integration"
+                  className="hover:text-[#17ace4] transition"
+                >
+                  Enterprise ERP &amp; SAP
                 </Link>
               </li>
               <li>

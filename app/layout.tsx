@@ -4,15 +4,20 @@ import { LocaleProvider } from "./components/LocaleProvider";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import EuControls from "./components/EuControls";
+import { SITE_INFO } from "@/lib/site";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_INFO.siteUrl),
   title: {
     default:
-      "Athena Technology Solutions Europe | Portugal MES & Smart Manufacturing Hub",
+      "Athena Technology Solutions Europe | Siemens Opcenter MES & Smart Manufacturing Hub",
     template: "%s | Athena Technology Solutions Europe",
   },
   description:
-    "Athena Technology, Unipessoal, Lda. delivers Critical Manufacturing MES, enterprise MES integration, ERP, cybersecurity, and FabOrchestrator.AI across Portugal and the European Union.",
+    "Athena Technology, Unipessoal, Lda. delivers Siemens Opcenter MES & APS, enterprise MES integration, ERP, cybersecurity, and FabOrchestrator.AI across Portugal and the European Union.",
+  alternates: {
+    canonical: "/",
+  },
   icons: {
     icon: [
       {
